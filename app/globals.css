@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-berry: #9f1d35;
+  --color-cream: #fbf3e4;
+  --color-gold: #f2c14e;
+  --color-pine: #1f5c45;
+  --font-sans: "Noto Sans Thai", system-ui, sans-serif;
+}
+
+body { overflow-x: hidden; }
+button, a { touch-action: manipulation; }
+/* ซ่อนลูกศรของช่องตัวเลข เพราะมีปุ่ม + − อยู่แล้ว */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input::-webkit-inner-spin-button, input::-webkit-outer-spin-button { -webkit-appearance: none; }
